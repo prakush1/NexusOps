@@ -1,0 +1,106 @@
+{
+    "sprint": {
+        "id": "sprint_25",
+        "name": "Sprint 25",
+        "project": "Project Nexus",
+        "goal": "Ship AI Insights Dashboard v1 to production, begin push notification closed beta",
+        "start_date": "2026-03-02",
+        "end_date": "2026-03-15",
+        "velocity_target": 44
+    },
+    "issues": [
+        {
+            "id": "NEX-111",
+            "summary": "AI Insights — NLQ interface production hardening",
+            "type": "Story",
+            "status": "To Do",
+            "assignee": "Aisha Bello",
+            "story_points": 8,
+            "epic": "AI Insights Dashboard",
+            "labels": [
+                "ai",
+                "backend"
+            ],
+            "blocked_by": [],
+            "priority": "Critical",
+            "description": "Error handling, rate limiting, prompt injection guards and latency optimisation for the NLQ endpoint before production release.",
+            "created": "2026-02-28",
+            "updated": "2026-02-28"
+        },
+        {
+            "id": "NEX-112",
+            "summary": "AI Insights — user feedback loop (thumbs up/down)",
+            "type": "Story",
+            "status": "To Do",
+            "assignee": "Rahul Mehta",
+            "story_points": 3,
+            "epic": "AI Insights Dashboard",
+            "labels": [
+                "frontend",
+                "feedback"
+            ],
+            "blocked_by": [],
+            "priority": "Medium",
+            "description": "Collect implicit feedback on AI responses. Log feedback events to Amplitude for model evaluation.",
+            "created": "2026-02-28",
+            "updated": "2026-02-28"
+        },
+        {
+            "id": "NEX-113",
+            "summary": "Push Notifications — closed beta rollout (100 users)",
+            "type": "Story",
+            "status": "To Do",
+            "assignee": "Carlos Vega",
+            "story_points": 5,
+            "epic": "Mobile Push Notifications",
+            "labels": [
+                "beta",
+                "mobile",
+                "push"
+            ],
+            "blocked_by": [
+                "NEX-106"
+            ],
+            "priority": "High",
+            "description": "Send first push notifications to 100 opted-in beta users. Monitor delivery rates, open rates and opt-out rates.",
+            "created": "2026-02-28",
+            "updated": "2026-02-28"
+        },
+        {
+            "id": "NEX-114",
+            "summary": "Onboarding — analyse A/B test results and decide winner",
+            "type": "Task",
+            "status": "To Do",
+            "assignee": "Priya Sharma",
+            "story_points": 2,
+            "epic": "Onboarding Revamp",
+            "labels": [
+                "ab-test",
+                "analysis"
+            ],
+            "blocked_by": [],
+            "priority": "Medium",
+            "description": "Review 2-week A/B test data from NEX-109. Statistical significance check. Ship winning variant.",
+            "created": "2026-02-28",
+            "updated": "2026-02-28"
+        },
+        {
+            "id": "NEX-115",
+            "summary": "Dashboard — accessibility audit (WCAG AA)",
+            "type": "Task",
+            "status": "To Do",
+            "assignee": "Tom Nguyen",
+            "story_points": 5,
+            "epic": "AI Insights Dashboard",
+            "labels": [
+                "accessibility",
+                "quality"
+            ],
+            "blocked_by": [],
+            "priority": "Medium",
+            "description": "Run automated axe-core audit + manual keyboard navigation test. Fix critical and serious issues before launch.",
+            "created": "2026-02-28",
+            "updated": "2026-02-28"
+        }
+    ]
+}

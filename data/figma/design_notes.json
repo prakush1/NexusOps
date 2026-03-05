@@ -1,0 +1,53 @@
+[
+    {
+        "feature": "AI Insights Dashboard",
+        "screens": [
+            {
+                "screen": "Query Input Panel",
+                "description": "Full-width text input with placeholder 'Ask anything about your product metrics…'. Below the input, suggested prompts appear as chips: 'DAU this week', 'Top features by usage', 'Funnel drop-off analysis'. A search icon and a send button are right-aligned. Background uses a frosted glass card on dark purple.",
+                "open_questions": [
+                    "Should we show recent queries in a dropdown history on focus?",
+                    "Is the chip suggestion approach discoverable enough, or do we need a help icon?"
+                ],
+                "url": "https://figma.com/file/nexus/ai-insights/query-panel",
+                "last_reviewed": "2026-02-25",
+                "reviewer": "Rahul Mehta"
+            },
+            {
+                "screen": "Insight Result Card",
+                "description": "After query submission: loading skeleton for 1.5s, then result card appears. Top: AI-generated headline (bold, 18px). Middle: chart (line or donut depending on metric type). Bottom: 2–3 paragraph AI interpretation in 14px body text. Footer: thumbs up / thumbs down feedback buttons + 'Export PDF' CTA. Card uses a subtle gradient border (indigo → cyan) to signal AI origin.",
+                "open_questions": [
+                    "Should the chart be interactive (hover tooltips) or static in v1?",
+                    "Is the gradient border too distracting? Alternative: left border accent only."
+                ],
+                "url": "https://figma.com/file/nexus/ai-insights/result-card",
+                "last_reviewed": "2026-02-26",
+                "reviewer": "Rahul Mehta"
+            }
+        ]
+    },
+    {
+        "feature": "Onboarding Revamp",
+        "screens": [
+            {
+                "screen": "Welcome Screen (Variant A)",
+                "description": "Full-screen gradient background (indigo → violet). Centre: product logo (48px), headline 'Your team's AI PM layer', sub-headline 'Connect your tools. Get instant insights. Ship smarter.' Large 'Get started' CTA button. Small 'Already have an account? Sign in' link below.",
+                "open_questions": [
+                    "Variant B uses 'See what's possible' as headline — which is more conversion-friendly?",
+                    "Should we add a 3-item feature highlight beneath the CTA?"
+                ],
+                "url": "https://figma.com/file/nexus/onboarding/welcome-a",
+                "last_reviewed": "2026-02-20",
+                "reviewer": "Tom Nguyen"
+            },
+            {
+                "screen": "Role Selection (Step 2)",
+                "description": "Three large card options: 'Product Manager', 'Engineering Lead', 'Delivery Manager'. Each card has an icon, role title, and one-line description. Active state uses indigo border + subtle shadow. Mobile: cards stack vertically with full-width touch targets. Fixed overflow issue from previous design (was using absolute positioning — now using flex column).",
+                "open_questions": [],
+                "url": "https://figma.com/file/nexus/onboarding/role-selection",
+                "last_reviewed": "2026-02-22",
+                "reviewer": "Tom Nguyen"
+            }
+        ]
+    }
+]

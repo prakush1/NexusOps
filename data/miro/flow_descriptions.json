@@ -1,0 +1,45 @@
+[
+    {
+        "board": "Project Nexus — User Journey Map",
+        "url": "https://miro.com/app/board/nexus-journey-map",
+        "last_updated": "2026-02-20",
+        "owner": "Priya Sharma",
+        "flows": [
+            {
+                "flow": "New User Onboarding",
+                "description": "Flow starts at marketing landing page. User clicks 'Start free' → Sign-up form (email + password) → Email verification → Welcome screen (A/B test) → Role selection (Step 2) → Optional: 3-step tutorial carousel → Dashboard (first meaningful action: run a query or view a report). Drop-off risk identified at Step 2 role selection and tutorial Step 2 ('Advanced filters'). Total steps: 7 for full flow, 4 if tutorial is skipped.",
+                "sticky_notes": [
+                    "Step 2 drop-off is ~38% — critical area to fix",
+                    "Power users abandon tutorial at step 2 — skip option needed",
+                    "Mobile: role selection dropdown broken on iOS <16 — P0 bug"
+                ]
+            },
+            {
+                "flow": "AI Insights Query Flow",
+                "description": "User lands on Dashboard → Clicks 'AI Insights' tab in left nav → Query panel loads → User types natural language question → System shows 1.5s skeleton loading state → Insight card renders with chart + AI text → User can thumbs-up/down, export PDF, or ask a follow-up. Error state: if query is ambiguous, system shows 3 suggested rephrased questions.",
+                "sticky_notes": [
+                    "What happens if query returns no data? Need empty state design",
+                    "Consider auto-suggestions on input focus for discoverability",
+                    "Follow-up questions (multi-turn): scope TBD — defer to Phase 2"
+                ]
+            }
+        ]
+    },
+    {
+        "board": "Sprint 24 Retrospective",
+        "url": "https://miro.com/app/board/nexus-retro-s24",
+        "last_updated": "2026-02-28",
+        "owner": "Priya Sharma",
+        "flows": [
+            {
+                "flow": "Retrospective Summary",
+                "description": "What went well: onboarding bugs (NEX-104, NEX-105) shipped on time; team velocity consistent at 19/20 SP in completed items. What didn't go well: NEX-101 data pipeline underestimated — originally 5 SP, re-estimated to 8 SP mid-sprint causing downstream blocks on NEX-103 and NEX-110. Action items: team to add 'dependency analysis' step in Sprint planning; Aisha to pair with Carlos on NEX-101 to unblock.",
+                "sticky_notes": [
+                    "NEX-101 re-estimation caused 2 cascading blocks — improve estimation process",
+                    "Team morale: 4/5 average on retro board",
+                    "Celebrate: NEX-104 mobile bug resolved in record time (2 days)"
+                ]
+            }
+        ]
+    }
+]
